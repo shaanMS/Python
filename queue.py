@@ -28,3 +28,10 @@ class MyQueue:
 
     def size(self):
         return len(self.queue)
+
+
+
+
+""" 
+
+har data structure k saare mthods jo stanadard hain wo yaad krlo ya kara do bass """
